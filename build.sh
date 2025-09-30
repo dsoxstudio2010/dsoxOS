@@ -1,6 +1,6 @@
 #!/bin/bash
 
-echo "=== Компиляция DsoxOS с отдельными приложениями ==="
+echo "=== Компиляция DsoxOS ==="
 
 # Очистка
 rm -rf build
@@ -25,7 +25,7 @@ ld -m elf_i386 -T kernel/linker.ld -o build/myos.kernel build/boot.o build/kerne
 
 # Проверяем что ядро создано
 if [ ! -f "build/myos.kernel" ]; then
-    echo "ОШИБКА: Файл ядра не создан!"
+    echo "error: Файл ядра не создан!"
     exit 1
 fi
 
@@ -34,5 +34,5 @@ cp build/myos.kernel isodir/boot/
 cp cfg/grub.cfg isodir/boot/grub/
 grub-mkrescue -o build/dsoxos.iso isodir
 
-echo "=== Готово! ==="
-echo "Запуск: ./run.sh"
+echo "=== complite! ==="
+echo "run: ./run.sh"
