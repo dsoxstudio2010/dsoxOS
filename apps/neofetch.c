@@ -1,4 +1,4 @@
-
+//херня полная
 extern void print(const char* str);
 extern void terminal_setcolor(unsigned char color);
 extern unsigned char make_color(unsigned char fg, unsigned char bg);
@@ -6,7 +6,7 @@ extern unsigned char make_color(unsigned char fg, unsigned char bg);
 void neofetch() {
     // ASCII DsoxOS
     terminal_setcolor(make_color(4, 0)); // Красный
-    print("    ____     \n");
+    print("    ____     \n"); //почемуто отоброжается не правильно
     print("   / _  \ ____  _____  __ \n");
     print("  / / / // __/ / _ \ \/ / \n"); 
     print(" / /_/ / \__ \/ // />//<  \n");
@@ -17,7 +17,7 @@ void neofetch() {
     print(" \___/ /____/    \n");
     
 
-    /*
+    /* арт от дип сика
     print("    __     _  _  __\n");
     print("   /  \\/  \\ / _ \\| |/ /\n");
     print("  / / / / / / // / \\ /   / \n");
